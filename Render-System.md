@@ -1,0 +1,1 @@
+Information about the design and implementation of the render system.
